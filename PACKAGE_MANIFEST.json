@@ -1,0 +1,298 @@
+{
+  "project": "Bangladesh_RF_v4",
+  "version": "4.11.0-extended-2026-08-02",
+  "generated_utc": "2026-08-02T13:36:00Z",
+  "file_count_excluding_manifest": 58,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 9589,
+      "sha256": "2b2ef52de04d27e10fc31bdbcd479e5b87e803a5919438246163b1aa1d0bb988"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 20558,
+      "sha256": "99bfc887cd80ec3373490bbd7d7d6ef1e9e038343dc34f0cc399e0d04440abb0"
+    },
+    {
+      "path": "VALIDATION_SUMMARY.md",
+      "size_bytes": 1406,
+      "sha256": "7d3c813127e8dceede9a8a3c8f23d99491265e4a19db13cde23b5613090c6f63"
+    },
+    {
+      "path": "VERSION",
+      "size_bytes": 27,
+      "sha256": "e0a5b68ed7b169510354e185cd23f31d888fab409f05f2eb2e2ac4468af10282"
+    },
+    {
+      "path": "colab/Bangladesh_RF_10m_pipeline.ipynb",
+      "size_bytes": 15793,
+      "sha256": "0d37b74db873277135e6f78997ef5fe96a4813f45946b4be509f33949c14ad4f"
+    },
+    {
+      "path": "config/project_config.json",
+      "size_bytes": 2132,
+      "sha256": "203bf7da304f2eb02cb041518b12388d790f22c471df96958fcd7c479f548213"
+    },
+    {
+      "path": "derived/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "derived/building_enrichment/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "derived/buildings/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "derived/extended_master/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "derived/master_stack/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "derived/morphology/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "derived/osm_cache/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "derived/osm_roads/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/BAND_DICTIONARY.md",
+      "size_bytes": 8939,
+      "sha256": "019d4d1fa5787d040dc2e914f242b01d6e7bc2afec823f5a9b08759e6c734ede"
+    },
+    {
+      "path": "docs/BUG_AUDIT_4.10.3.md",
+      "size_bytes": 3499,
+      "sha256": "95264fce9ad830e1f6f5d0b35cf6e2eeab01a73fe3874738d72eb8b36d8c7853"
+    },
+    {
+      "path": "docs/BUG_AUDIT_4.10.4.md",
+      "size_bytes": 2157,
+      "sha256": "0a90680d3715ef8f719d4c001ef29b6aa82fe022f959ee019dd6c996ccf0c4eb"
+    },
+    {
+      "path": "docs/BUG_AUDIT_4.10.5.md",
+      "size_bytes": 3961,
+      "sha256": "60293e6522e00f80d67d075302dfd42ae3548e7e08d8bb618c23df990c0a762f"
+    },
+    {
+      "path": "docs/DATA_SOURCES_AND_LIMITATIONS.md",
+      "size_bytes": 6293,
+      "sha256": "37373b7f46cf79c210b6969aae292ea7a077d3432b5cf8048d235ab650501147"
+    },
+    {
+      "path": "docs/OFFICIAL_REFERENCES.md",
+      "size_bytes": 3806,
+      "sha256": "3d9b438f09e15f2771cd0ac39341653702f134191bb1d975bd8c7e86d01d03ad"
+    },
+    {
+      "path": "docs/PORTED_COMPONENTS_4.11.0.md",
+      "size_bytes": 3723,
+      "sha256": "462ea1fe1676a7928513f1867439eceb1b96365514834156d1f52707f4a1fc95"
+    },
+    {
+      "path": "docs/RUN_ORDER.md",
+      "size_bytes": 1490,
+      "sha256": "e40873beb9fe8f30644580973c0dd7a266c87737b07a3c91bc9ee197eaf7bfd7"
+    },
+    {
+      "path": "docs/STORAGE_ESTIMATE.md",
+      "size_bytes": 1604,
+      "sha256": "1d3860b3cea65335b041cbe0559fadfb45ad75d0de98be789440f93b965f1eac"
+    },
+    {
+      "path": "gee/01_gee_generate_tile_grid.js",
+      "size_bytes": 3694,
+      "sha256": "aefbccec61d6bae5efb236cdb01fa427d803584141e181f1f1fe5f34a022134d"
+    },
+    {
+      "path": "gee/02_gee_export_rf_tile.js",
+      "size_bytes": 34434,
+      "sha256": "d98e816d0208384d98a7a4c70cbea855697f38857db1404cfc03c8b845ad3dfa"
+    },
+    {
+      "path": "gee/03_gee_export_seasonal_10m.js",
+      "size_bytes": 15388,
+      "sha256": "d2166293dca4ed61bc451b374d9d8d12cfd75cbd4ac5c6c043c836d161870335"
+    },
+    {
+      "path": "gee/04_gee_export_autonomous_metrics.js",
+      "size_bytes": 15246,
+      "sha256": "44d6d9d8ee70f2a57870735cdd8681306feb3c6807bbe12ff13d158452e844e1"
+    },
+    {
+      "path": "gee/05_gee_canopy_height_model.js",
+      "size_bytes": 15463,
+      "sha256": "3cbc4933868bc050e1a70c0264d832ffcf0784c1ad854ec2c8d713df4b633354"
+    },
+    {
+      "path": "gee/06_gee_export_auxiliary_context_10m.js",
+      "size_bytes": 15885,
+      "sha256": "976f8e3e6020dbd3327b9d51b4760682e742b1715b852d0591aca7a1b6108c86"
+    },
+    {
+      "path": "gee/07_gee_export_building_polygons.js",
+      "size_bytes": 4916,
+      "sha256": "a31a1b2b620375b02267b93cb587604fd70bc75742bdef914ad9e3b94d55526e"
+    },
+    {
+      "path": "gee_exports/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/aux_hydrology_classes_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/aux_hydrology_continuous_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/aux_settlement_classes_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/aux_settlement_continuous_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/aux_vegetation_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/building_core_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/building_masks_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/building_morph_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/building_polygons/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/canopy_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/clutter_classes_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/clutter_continuous_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/grid/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/morphology_base_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/seasonal_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gee_exports/terrain_10m/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 160,
+      "sha256": "468b86b1bfb0601c6639bc575d227105a67b95ed54c05f9c95c3a79411890ec3"
+    },
+    {
+      "path": "scripts/06_python_derive_autonomous_morphology.py",
+      "size_bytes": 27090,
+      "sha256": "c4dc14462531ad9729b89c7b6d10f60280d4025d4ab9a688b5c680b80b60d457"
+    },
+    {
+      "path": "scripts/07_python_fetch_osm_roads.py",
+      "size_bytes": 33513,
+      "sha256": "88e8e2b2249476074d335424cf2e3af8e9d11fa2b54930924c0895ca75296e7e"
+    },
+    {
+      "path": "scripts/08_python_build_master_stack.py",
+      "size_bytes": 13304,
+      "sha256": "581643c918927ed6c30ca56f54377627bd605d0c0bd8aa3c838863a484aa2988"
+    },
+    {
+      "path": "scripts/09_python_validate_10m.py",
+      "size_bytes": 13194,
+      "sha256": "5d1c989543f8c061536adccc22425924f9f149144e56c32f6e57c7850486c3fd"
+    },
+    {
+      "path": "scripts/10_python_organize_drive_exports.py",
+      "size_bytes": 3464,
+      "sha256": "5ad53ae27e2d2a1d89ca1a47da3adcb331dea635556287a0fe409c1bffc7b1d3"
+    },
+    {
+      "path": "scripts/11_python_estimate_storage.py",
+      "size_bytes": 4567,
+      "sha256": "e7733b58c42f88d33ad5226c99d1f088a08100e9dd534a713a6c96d8d5136f67"
+    },
+    {
+      "path": "scripts/12_python_enrich_building_polygons.py",
+      "size_bytes": 8622,
+      "sha256": "655c63410a020cb2aa942e1a4622c1c34005568f5658854ad783a9a0d3fe2d3d"
+    },
+    {
+      "path": "scripts/13_python_build_extended_master_stack.py",
+      "size_bytes": 7647,
+      "sha256": "a81d4c1a4ee08190717f92acb36577ef00fb48c7bdf64b2848494ca397151494"
+    },
+    {
+      "path": "tests/synthetic_pipeline_test.py",
+      "size_bytes": 29353,
+      "sha256": "20b583421b532481f3a58aab66b362791f1172699c443505e9f11725dea0d982"
+    }
+  ]
+}

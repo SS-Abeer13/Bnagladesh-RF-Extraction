@@ -1,0 +1,67 @@
+{
+  "project_name": "Bangladesh_RF_v4",
+  "drive_folder": "Bangladesh_RF_v4",
+  "drive_folder_id": "1z5q4twUeCr4x0G56aLfIVHUKJ2st3OhK",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1z5q4twUeCr4x0G56aLfIVHUKJ2st3OhK",
+  "tile_size_m": 10000,
+  "output_resolution_m": 10,
+  "utm_zones": {
+    "Z45": "EPSG:32645",
+    "Z46": "EPSG:32646"
+  },
+  "core_year": 2023,
+  "update_year": 2025,
+  "season_year": 2023,
+  "canopy_model_year": 2023,
+  "nodata": {
+    "uint8": 255,
+    "uint16": 65535,
+    "int16": -32768,
+    "float32": -9999.0
+  },
+  "grid_contract": {
+    "pixel_size_m": 10,
+    "nominal_tile_width_pixels": 1000,
+    "nominal_tile_height_pixels": 1000,
+    "north_up": true,
+    "crs_by_tile_zone": true,
+    "zone_specific_valid_mask": true
+  },
+  "road_distance_max_m": 5000,
+  "road_query_buffer_m": 5000,
+  "storage_assumptions": {
+    "assumed_bangladesh_land_area_km2": 148000,
+    "assumed_export_tile_count": 1800,
+    "full_tile_pixels": 1000000,
+    "compact_final_band_count": 183,
+    "decoded_master_dtype": "float32",
+    "recommended_working_storage_tb": 3.0,
+    "recommended_storage_with_drive_duplicates_tb": 4.0,
+    "note": "Conservative planning assumption. Includes full-tile seam overhead, while zone masks prevent duplicate valid pixels. Replace tile count with script 01 output and run script 11.",
+    "morphology_base_band_count": 24,
+    "recommended_extended_working_storage_tb": 4.0,
+    "recommended_extended_with_duplicates_tb": 5.0,
+    "complete_extended_band_count": 221
+  },
+  "package_version": "4.11.0-extended-2026-08-02",
+  "canopy_training_year": 2022,
+  "optional_auxiliary_products": {
+    "vegetation_reference_float32_bands": 9,
+    "hydrology_continuous_float32_bands": 11,
+    "hydrology_class_int16_bands": 2,
+    "settlement_continuous_float32_bands": 8,
+    "settlement_class_int16_bands": 1,
+    "road_aux_int16_bands": 7,
+    "complete_extended_master_float32_bands": 221,
+    "core_master_remains_unchanged": true
+  },
+  "osm": {
+    "diagnostic_mode": "overpass",
+    "nationwide_mode": "geofabrik",
+    "geofabrik_url": "https://download.geofabrik.de/asia/bangladesh-latest-free.gpkg.zip",
+    "distance_max_m": 5000,
+    "query_buffer_m": 5000,
+    "core_raster_bands": 5,
+    "aux_raster_bands": 7
+  }
+}

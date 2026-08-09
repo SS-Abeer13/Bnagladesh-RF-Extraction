@@ -1,0 +1,31 @@
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache & temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Data outputs & heavy rasters
+gee_exports/**/*.tif
+gee_exports/**/*.json
+gee_exports/**/*.csv
+gee_exports/building_polygons/*
+derived/
+logs/*.json
+logs/*.csv
+tests/_synthetic_output/
+
+# Keep grid placeholders
+!gee_exports/grid/.gitkeep
+!gee_exports/.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
